@@ -1,0 +1,8 @@
+[
+  {
+    "debug": "Calling MCP tool: deploy_to_github",
+    "timestamp": "2026-02-06T09:00:31.645Z",
+    "sessionId": "43ebb2da-5789-40fe-9270-8731384312bc",
+    "cwd": "/home/user/app"
+  }
+]
